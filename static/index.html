@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>재고관리</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="login" class="hide"></div>
+<div id="app" class="hide">
+  <header id="top">
+    <button id="menuBtn" class="ghost" title="메뉴 접기/펴기">☰</button>
+    <h1 id="appTitle">재고관리</h1><span id="ver"></span><button id="titleEdit" class="ghost hide" title="프로그램 이름 바꾸기">✎</button>
+    <span class="grow"></span>
+    <span id="who"></span>
+  </header>
+  <div id="body">
+    <aside id="side"><nav id="menu"></nav>
+      <div id="sidefoot"><button id="pwBtn">🔑 비밀번호 변경</button><button id="logoutBtn">⎋ 로그아웃</button><button id="quitBtn" class="danger">⏻ 프로그램 종료</button><div id="credit">Product by z2roN</div></div></aside>
+    <main id="main"></main>
+  </div>
+</div>
+<div id="modal" class="hide"></div>
+<div id="toast"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
